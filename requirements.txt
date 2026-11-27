@@ -1,0 +1,7 @@
+# Runtime
+PyYAML==6.0.4
+aiosmtpd==1.4.6
+python-dotenv==1.2.4
+# Google Sheets source (only imported when source.type is gsheet)
+gspread==6.2.1
+google-auth==2.63.1

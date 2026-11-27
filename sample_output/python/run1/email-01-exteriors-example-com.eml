@@ -1,0 +1,394 @@
+From: Lead Intake Bot <lead-bot@example.com>
+To: exteriors@example.com
+Subject: [Leads] 12 new leads (4 high priority) | 2 repeat inquiries
+Date: Fri, 27 Nov 2026 17:33:26 +0900
+Message-ID: <179576840608.41716.5219353545909852065@example.com>
+X-Lead-Ids: L-D301B701F5, L-D9B51240C6, L-F053E7F61A, L-DA505FBF27,
+ L-D62FEA0E32, L-2F8573A804, L-525FE74B16, L-2316861D62, L-C04B501775,
+ L-F7967B81A8, L-06616C760C, L-9D1B752DD4, L-EC8BD05D46, L-EFBCE47A6D
+X-Lead-Intake-Run: 1
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5663844775882330260=="
+
+--===============5663844775882330260==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Cedar Lane Home Services (fictional) - lead digest for exteriors@example.com
+
+New: 12 (high: 4) | Repeat inquiries: 2 | Need review: 0
+
+[HIGH] Benjamin Ortiz - Roof repair - budget 22,000 ($22,000)
+  benjamin.ortiz@example.com | +1 (646) 555-0116 | no company
+  Submitted 2026-11-07 09:14 | L-D301B701F5 | row 18: leads_sheet.csv#row=3D18
+  Why: high: large job (budget 22,000 >=3D 10,000); medium: mid-size job (bud=
+get 22,000 >=3D 3,000)
+  Full roof replacement quote for a two-story house.
+
+[HIGH] Amelia Scott - Painting - budget 15,000 ($15,000)
+  amelia.scott@example.com | +1 (312) 555-0125 | Scott & Lane Home Goods
+  Submitted 2026-11-11 08:18 | L-D9B51240C6 | row 27: leads_sheet.csv#row=3D27
+  Why: high: large job (budget 15,000 >=3D 10,000); medium: mid-size job (bud=
+get 15,000 >=3D 3,000); medium: commercial client (keyword 'retail')
+  Repaint the inside of our retail store, about 4,000 sq ft.
+
+[HIGH] Mason Lee - Roof repair - budget 11,000 ($11,000)
+  mason.lee@example.com | +1 (312) 555-0133 | no company
+  Submitted 2026-11-17 13:13 | L-F053E7F61A | row 35: leads_sheet.csv#row=3D35
+  Why: high: large job (budget 11,000 >=3D 10,000); medium: mid-size job (bud=
+get 11,000 >=3D 3,000)
+  Roof is 25 years old, we want to replace it before winter.
+
+[HIGH] Aisha Rahman - Roof repair - budget not sure
+  aisha.rahman@example.com | +1 (773) 555-0107 | no company
+  Submitted 2026-11-04 08:03 | L-DA505FBF27 | row 9: leads_sheet.csv#row=3D9
+  Why: high: urgent wording (keyword 'leaking')
+  Water is leaking through the ceiling in the upstairs bedroom when it rains.
+
+[MEDIUM] Emma Clarke - Painting - budget 7,500 ($7,500)
+  emma.clarke@example.com | +1 (312) 555-0115 | Clarke Dental
+  Submitted 2026-11-06 13:33 | L-D62FEA0E32 | row 17: leads_sheet.csv#row=3D17
+  Why: medium: mid-size job (budget 7,500 >=3D 3,000); medium: commercial cli=
+ent (keyword 'office')
+  Repaint our dental office over a weekend so we can stay open during the wee=
+k.
+
+[MEDIUM] Victoria Hale - Painting - budget 3,200 ($3,200)
+  victoria.hale@example.com | +1 (312) 555-0138 | no company
+  Submitted 2026-11-22 10:40 | L-2F8573A804 | row 40: leads_sheet.csv#row=3D40
+  Why: medium: mid-size job (budget 3,200 >=3D 3,000)
+  Back again - we postponed in October and are ready to book now.
+
+[MEDIUM] Victoria Hale - Painting - budget 3,200 ($3,200)
+  victoria.hale@example.com | +1 (312) 555-0138 | no company
+  Submitted 2026-10-08 09:30 | L-525FE74B16 | row 2: leads_sheet.csv#row=3D2
+  Why: medium: mid-size job (budget 3,200 >=3D 3,000)
+  Repaint the exterior of a small bungalow. Mostly siding and trim.
+
+[MEDIUM] Lucas van der Berg - Painting - budget 3,000 (3000)
+  lucas.vdberg@example.com | +442079460958 | no company
+  Submitted 2026-11-07 15:02 | L-2316861D62 | row 20: leads_sheet.csv#row=3D20
+  Why: medium: mid-size job (budget 3,000 >=3D 3,000)
+  Living room and hallway. I am in London until the 20th, email is best.
+
+[LOW] Marcus Reyes - Painting - budget 2,500 (2500)
+  marcus.reyes@example.com | +1 (312) 555-0102 | no company
+  Submitted 2026-11-02 09:40 | L-C04B501775 | row 4: leads_sheet.csv#row=3D4
+  Exterior trim and front door painting.
+
+[LOW] Henry Walsh - Roof repair - budget 1,800 ($1,800)
+  henry.walsh@example.com | +1 (312) 555-0123 | no company
+  Submitted 2026-11-10 09:00 | L-F7967B81A8 | row 25: leads_sheet.csv#row=3D25
+  Gutter replacement and minor flashing repair.
+
+[LOW] Nora Hughes - Painting - budget 1,200 ($1,200)
+  nora.hughes@example.com | +1 (312) 555-0129 | no company
+  Submitted 2026-11-13 10:10 | L-06616C760C | row 31: leads_sheet.csv#row=3D31
+  Paint a kid's bedroom.
+
+[LOW] Harper Cole - Painting - budget 800 ($800)
+  harper.cole@example.com | +1 (773) 555-0134 | no company
+  Submitted 2026-11-18 10:05 | L-9D1B752DD4 | row 36: leads_sheet.csv#row=3D36
+  Fence staining.
+
+Repeat inquiries (same email within the dedupe window):
+  Marcus Reyes <marcus.reyes@example.com> - repeat of L-C04B501775 - row 13
+  Aisha Rahman <aisha.rahman@example.com> - repeat of L-DA505FBF27 - row 32
+
+--===============5663844775882330260==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!doctype html>
+<html><body style=3D"margin:0;background:#f2f4f7;font-family:Arial,Helvetica,=
+sans-serif;color:#101828">
+<table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0"><tr><td align=3D"ce=
+nter" style=3D"padding:20px">
+<table width=3D"640" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:=
+#fff;border:1px solid #eaecf0;border-radius:8px">
+<tr><td style=3D"padding:16px;background:#101828;color:#fff;border-radius:8px=
+ 8px 0 0">
+<div style=3D"font-size:12px;opacity:.8">Cedar Lane Home Services (fictional)=
+</div>
+<div style=3D"font-size:18px;font-weight:bold">Lead digest for exteriors@exam=
+ple.com</div></td></tr>
+<tr><td style=3D"padding:12px 16px;font-size:14px"><b>12</b> new (<b>4</b> hi=
+gh priority) &middot; <b>2</b> repeat inquiries &middot; <b>0</b> need review=
+</td></tr>
+<tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#b42318;color:#fff;font-size:12px;font-weight:bold">HIGH</span>
+<b style=3D"font-size:15px;margin-left:6px">Benjamin Ortiz</b> <span style=3D=
+"color:#475467"></span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Roof repair</b></td></tr>
+<tr><td>Budget</td><td>22,000 ($22,000)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:benjamin.ortiz@example.com" style=3D"=
+color:#175cd3">benjamin.ortiz@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (646) 555-0116</td></tr>
+<tr><td>Submitted</td><td>2026-11-07 09:14</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D18=
+</span> &middot; L-D301B701F5</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Full roof replacement quote for a two-story house.</=
+p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>high: large job (budget 22,000 &gt;=3D 10,000)</li><li>medium:=
+ mid-size job (budget 22,000 &gt;=3D 3,000)</li></ul></div>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#b42318;color:#fff;font-size:12px;font-weight:bold">HIGH</span>
+<b style=3D"font-size:15px;margin-left:6px">Amelia Scott</b> <span style=3D"c=
+olor:#475467">Scott &amp; Lane Home Goods</span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Painting</b></td></tr>
+<tr><td>Budget</td><td>15,000 ($15,000)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:amelia.scott@example.com" style=3D"co=
+lor:#175cd3">amelia.scott@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (312) 555-0125</td></tr>
+<tr><td>Submitted</td><td>2026-11-11 08:18</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D27=
+</span> &middot; L-D9B51240C6</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Repaint the inside of our retail store, about 4,000 =
+sq ft.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>high: large job (budget 15,000 &gt;=3D 10,000)</li><li>medium:=
+ mid-size job (budget 15,000 &gt;=3D 3,000)</li><li>medium: commercial client=
+ (keyword &#x27;retail&#x27;)</li></ul></div>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#b42318;color:#fff;font-size:12px;font-weight:bold">HIGH</span>
+<b style=3D"font-size:15px;margin-left:6px">Mason Lee</b> <span style=3D"colo=
+r:#475467"></span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Roof repair</b></td></tr>
+<tr><td>Budget</td><td>11,000 ($11,000)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:mason.lee@example.com" style=3D"color=
+:#175cd3">mason.lee@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (312) 555-0133</td></tr>
+<tr><td>Submitted</td><td>2026-11-17 13:13</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D35=
+</span> &middot; L-F053E7F61A</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Roof is 25 years old, we want to replace it before w=
+inter.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>high: large job (budget 11,000 &gt;=3D 10,000)</li><li>medium:=
+ mid-size job (budget 11,000 &gt;=3D 3,000)</li></ul></div>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#b42318;color:#fff;font-size:12px;font-weight:bold">HIGH</span>
+<b style=3D"font-size:15px;margin-left:6px">Aisha Rahman</b> <span style=3D"c=
+olor:#475467"></span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Roof repair</b></td></tr>
+<tr><td>Budget</td><td>not sure</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:aisha.rahman@example.com" style=3D"co=
+lor:#175cd3">aisha.rahman@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (773) 555-0107</td></tr>
+<tr><td>Submitted</td><td>2026-11-04 08:03</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D9<=
+/span> &middot; L-DA505FBF27</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Water is leaking through the ceiling in the upstairs=
+ bedroom when it rains.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>high: urgent wording (keyword &#x27;leaking&#x27;)</li></ul></=
+div>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#b54708;color:#fff;font-size:12px;font-weight:bold">MEDIUM</span>
+<b style=3D"font-size:15px;margin-left:6px">Emma Clarke</b> <span style=3D"co=
+lor:#475467">Clarke Dental</span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Painting</b></td></tr>
+<tr><td>Budget</td><td>7,500 ($7,500)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:emma.clarke@example.com" style=3D"col=
+or:#175cd3">emma.clarke@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (312) 555-0115</td></tr>
+<tr><td>Submitted</td><td>2026-11-06 13:33</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D17=
+</span> &middot; L-D62FEA0E32</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Repaint our dental office over a weekend so we can s=
+tay open during the week.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>medium: mid-size job (budget 7,500 &gt;=3D 3,000)</li><li>medi=
+um: commercial client (keyword &#x27;office&#x27;)</li></ul></div>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#b54708;color:#fff;font-size:12px;font-weight:bold">MEDIUM</span>
+<b style=3D"font-size:15px;margin-left:6px">Victoria Hale</b> <span style=3D"=
+color:#475467"></span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Painting</b></td></tr>
+<tr><td>Budget</td><td>3,200 ($3,200)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:victoria.hale@example.com" style=3D"c=
+olor:#175cd3">victoria.hale@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (312) 555-0138</td></tr>
+<tr><td>Submitted</td><td>2026-11-22 10:40</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D40=
+</span> &middot; L-2F8573A804</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Back again - we postponed in October and are ready t=
+o book now.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>medium: mid-size job (budget 3,200 &gt;=3D 3,000)</li></ul></d=
+iv>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#b54708;color:#fff;font-size:12px;font-weight:bold">MEDIUM</span>
+<b style=3D"font-size:15px;margin-left:6px">Victoria Hale</b> <span style=3D"=
+color:#475467"></span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Painting</b></td></tr>
+<tr><td>Budget</td><td>3,200 ($3,200)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:victoria.hale@example.com" style=3D"c=
+olor:#175cd3">victoria.hale@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (312) 555-0138</td></tr>
+<tr><td>Submitted</td><td>2026-10-08 09:30</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D2<=
+/span> &middot; L-525FE74B16</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Repaint the exterior of a small bungalow. Mostly sid=
+ing and trim.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>medium: mid-size job (budget 3,200 &gt;=3D 3,000)</li></ul></d=
+iv>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#b54708;color:#fff;font-size:12px;font-weight:bold">MEDIUM</span>
+<b style=3D"font-size:15px;margin-left:6px">Lucas van der Berg</b> <span styl=
+e=3D"color:#475467"></span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Painting</b></td></tr>
+<tr><td>Budget</td><td>3,000 (3000)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:lucas.vdberg@example.com" style=3D"co=
+lor:#175cd3">lucas.vdberg@example.com</a></td></tr>
+<tr><td>Phone</td><td>+442079460958</td></tr>
+<tr><td>Submitted</td><td>2026-11-07 15:02</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D20=
+</span> &middot; L-2316861D62</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Living room and hallway. I am in London until the 20=
+th, email is best.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>medium: mid-size job (budget 3,000 &gt;=3D 3,000)</li></ul></d=
+iv>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#475467;color:#fff;font-size:12px;font-weight:bold">LOW</span>
+<b style=3D"font-size:15px;margin-left:6px">Marcus Reyes</b> <span style=3D"c=
+olor:#475467"></span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Painting</b></td></tr>
+<tr><td>Budget</td><td>2,500 (2500)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:marcus.reyes@example.com" style=3D"co=
+lor:#175cd3">marcus.reyes@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (312) 555-0102</td></tr>
+<tr><td>Submitted</td><td>2026-11-02 09:40</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D4<=
+/span> &middot; L-C04B501775</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Exterior trim and front door painting.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>default priority</li></ul></div>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#475467;color:#fff;font-size:12px;font-weight:bold">LOW</span>
+<b style=3D"font-size:15px;margin-left:6px">Henry Walsh</b> <span style=3D"co=
+lor:#475467"></span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Roof repair</b></td></tr>
+<tr><td>Budget</td><td>1,800 ($1,800)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:henry.walsh@example.com" style=3D"col=
+or:#175cd3">henry.walsh@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (312) 555-0123</td></tr>
+<tr><td>Submitted</td><td>2026-11-10 09:00</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D25=
+</span> &middot; L-F7967B81A8</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Gutter replacement and minor flashing repair.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>default priority</li></ul></div>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#475467;color:#fff;font-size:12px;font-weight:bold">LOW</span>
+<b style=3D"font-size:15px;margin-left:6px">Nora Hughes</b> <span style=3D"co=
+lor:#475467"></span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Painting</b></td></tr>
+<tr><td>Budget</td><td>1,200 ($1,200)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:nora.hughes@example.com" style=3D"col=
+or:#175cd3">nora.hughes@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (312) 555-0129</td></tr>
+<tr><td>Submitted</td><td>2026-11-13 10:10</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D31=
+</span> &middot; L-06616C760C</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Paint a kid&#x27;s bedroom.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>default priority</li></ul></div>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#475467;color:#fff;font-size:12px;font-weight:bold">LOW</span>
+<b style=3D"font-size:15px;margin-left:6px">Harper Cole</b> <span style=3D"co=
+lor:#475467"></span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Painting</b></td></tr>
+<tr><td>Budget</td><td>800 ($800)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:harper.cole@example.com" style=3D"col=
+or:#175cd3">harper.cole@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (773) 555-0134</td></tr>
+<tr><td>Submitted</td><td>2026-11-18 10:05</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D36=
+</span> &middot; L-9D1B752DD4</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Fence staining.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>default priority</li></ul></div>
+</td></tr>
+<tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0"><b>Repeat in=
+quiries (same email within the dedupe window)</b><table style=3D"margin-top:6=
+px;font-size:13px;border-collapse:collapse" cellpadding=3D"4"><tr style=3D"ba=
+ckground:#f2f4f7;text-align:left"><th>Name</th><th>Email</th><th>Repeat of</t=
+h><th>Row</th></tr><tr><td>Marcus Reyes</td><td>marcus.reyes@example.com</td>=
+<td>L-C04B501775</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D=
+13</span></td></tr><tr><td>Aisha Rahman</td><td>aisha.rahman@example.com</td>=
+<td>L-DA505FBF27</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D=
+32</span></td></tr></table></td></tr>
+
+<tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0;font-size:11p=
+x;color:#667085">
+Sent automatically by lead-intake-automation. Each row is also marked in the =
+sheet's Status column.</td></tr>
+</table></td></tr></table></body></html>
+
+--===============5663844775882330260==--

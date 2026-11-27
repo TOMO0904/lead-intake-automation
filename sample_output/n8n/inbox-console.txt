@@ -1,0 +1,5 @@
+local inbox listening on http://127.0.0.1:8765 (Ctrl+C to stop)
+received: exteriors@example.com | [Leads] 12 new leads (4 high priority) | 2 repeat inquiries
+received: kitchens@example.com | [Leads] 12 new leads (6 high priority) | 2 repeat inquiries
+received: office@example.com | [Leads] 6 new leads (1 high priority)
+received: office@example.com | [Leads] 6 rows need review

@@ -1,0 +1,220 @@
+  would email exteriors@example.com: [Leads] 12 new leads (4 high priority) | 2 repeat inquiries
+  would email kitchens@example.com: [Leads] 12 new leads (6 high priority) | 2 repeat inquiries
+  would email office@example.com: [Leads] 6 new leads (1 high priority) | 6 need review
+DRY RUN (nothing sent or saved): 40 rows read, 0 already processed, 40 new -> 30 leads, 6 need review, 4 duplicates | would send 3 email(s) covering 40 lead(s), 0 failed | status: ok
+
+========================================================================
+To: exteriors@example.com
+Subject: [Leads] 12 new leads (4 high priority) | 2 repeat inquiries
+
+Cedar Lane Home Services (fictional) - lead digest for exteriors@example.com
+
+New: 12 (high: 4) | Repeat inquiries: 2 | Need review: 0
+
+[HIGH] Benjamin Ortiz - Roof repair - budget 22,000 ($22,000)
+  benjamin.ortiz@example.com | +1 (646) 555-0116 | no company
+  Submitted 2026-11-07 09:14 | L-D301B701F5 | row 18: leads_sheet.csv#row=18
+  Why: high: large job (budget 22,000 >= 10,000); medium: mid-size job (budget 22,000 >= 3,000)
+  Full roof replacement quote for a two-story house.
+
+[HIGH] Amelia Scott - Painting - budget 15,000 ($15,000)
+  amelia.scott@example.com | +1 (312) 555-0125 | Scott & Lane Home Goods
+  Submitted 2026-11-11 08:18 | L-D9B51240C6 | row 27: leads_sheet.csv#row=27
+  Why: high: large job (budget 15,000 >= 10,000); medium: mid-size job (budget 15,000 >= 3,000); medium: commercial client (keyword 'retail')
+  Repaint the inside of our retail store, about 4,000 sq ft.
+
+[HIGH] Mason Lee - Roof repair - budget 11,000 ($11,000)
+  mason.lee@example.com | +1 (312) 555-0133 | no company
+  Submitted 2026-11-17 13:13 | L-F053E7F61A | row 35: leads_sheet.csv#row=35
+  Why: high: large job (budget 11,000 >= 10,000); medium: mid-size job (budget 11,000 >= 3,000)
+  Roof is 25 years old, we want to replace it before winter.
+
+[HIGH] Aisha Rahman - Roof repair - budget not sure
+  aisha.rahman@example.com | +1 (773) 555-0107 | no company
+  Submitted 2026-11-04 08:03 | L-DA505FBF27 | row 9: leads_sheet.csv#row=9
+  Why: high: urgent wording (keyword 'leaking')
+  Water is leaking through the ceiling in the upstairs bedroom when it rains.
+
+[MEDIUM] Emma Clarke - Painting - budget 7,500 ($7,500)
+  emma.clarke@example.com | +1 (312) 555-0115 | Clarke Dental
+  Submitted 2026-11-06 13:33 | L-D62FEA0E32 | row 17: leads_sheet.csv#row=17
+  Why: medium: mid-size job (budget 7,500 >= 3,000); medium: commercial client (keyword 'office')
+  Repaint our dental office over a weekend so we can stay open during the week.
+
+[MEDIUM] Victoria Hale - Painting - budget 3,200 ($3,200)
+  victoria.hale@example.com | +1 (312) 555-0138 | no company
+  Submitted 2026-11-22 10:40 | L-2F8573A804 | row 40: leads_sheet.csv#row=40
+  Why: medium: mid-size job (budget 3,200 >= 3,000)
+  Back again - we postponed in October and are ready to book now.
+
+[MEDIUM] Victoria Hale - Painting - budget 3,200 ($3,200)
+  victoria.hale@example.com | +1 (312) 555-0138 | no company
+  Submitted 2026-10-08 09:30 | L-525FE74B16 | row 2: leads_sheet.csv#row=2
+  Why: medium: mid-size job (budget 3,200 >= 3,000)
+  Repaint the exterior of a small bungalow. Mostly siding and trim.
+
+[MEDIUM] Lucas van der Berg - Painting - budget 3,000 (3000)
+  lucas.vdberg@example.com | +442079460958 | no company
+  Submitted 2026-11-07 15:02 | L-2316861D62 | row 20: leads_sheet.csv#row=20
+  Why: medium: mid-size job (budget 3,000 >= 3,000)
+  Living room and hallway. I am in London until the 20th, email is best.
+
+[LOW] Marcus Reyes - Painting - budget 2,500 (2500)
+  marcus.reyes@example.com | +1 (312) 555-0102 | no company
+  Submitted 2026-11-02 09:40 | L-C04B501775 | row 4: leads_sheet.csv#row=4
+  Exterior trim and front door painting.
+
+[LOW] Henry Walsh - Roof repair - budget 1,800 ($1,800)
+  henry.walsh@example.com | +1 (312) 555-0123 | no company
+  Submitted 2026-11-10 09:00 | L-F7967B81A8 | row 25: leads_sheet.csv#row=25
+  Gutter replacement and minor flashing repair.
+
+[LOW] Nora Hughes - Painting - budget 1,200 ($1,200)
+  nora.hughes@example.com | +1 (312) 555-0129 | no company
+  Submitted 2026-11-13 10:10 | L-06616C760C | row 31: leads_sheet.csv#row=31
+  Paint a kid's bedroom.
+
+[LOW] Harper Cole - Painting - budget 800 ($800)
+  harper.cole@example.com | +1 (773) 555-0134 | no company
+  Submitted 2026-11-18 10:05 | L-9D1B752DD4 | row 36: leads_sheet.csv#row=36
+  Fence staining.
+
+Repeat inquiries (same email within the dedupe window):
+  Marcus Reyes <marcus.reyes@example.com> - repeat of L-C04B501775 - row 13
+  Aisha Rahman <aisha.rahman@example.com> - repeat of L-DA505FBF27 - row 32
+
+
+========================================================================
+To: kitchens@example.com
+Subject: [Leads] 12 new leads (6 high priority) | 2 repeat inquiries
+
+Cedar Lane Home Services (fictional) - lead digest for kitchens@example.com
+
+New: 12 (high: 6) | Repeat inquiries: 2 | Need review: 0
+
+[HIGH] Sebastian Moore - Kitchen remodel - budget 50,000 ($50,000)
+  sebastian.moore@example.com | +1 (646) 555-0140 | no company
+  Submitted 2026-11-23 14:15 | L-9624EE7C42 | row 41: leads_sheet.csv#row=41
+  Why: high: large job (budget 50,000 >= 10,000); medium: mid-size job (budget 50,000 >= 3,000)
+  Whole first-floor renovation including the kitchen.
+
+[HIGH] Sofia Marquez - Kitchen remodel - budget 45,000 ($35,000 - $45,000)
+  sofia.marquez@example.com | +1 (646) 555-0105 | Marquez Bistro
+  Submitted 2026-11-03 10:12 | L-242C72105D | row 7: leads_sheet.csv#row=7
+  Why: high: large job (budget 45,000 >= 10,000); medium: mid-size job (budget 45,000 >= 3,000); medium: commercial client (keyword 'restaurant')
+  Commercial kitchen refresh for our restaurant. We need a quote and a timeline.  Open to evening work.
+
+[HIGH] Samuel Price - Kitchen remodel - budget 25,000 ($25k+)
+  samuel.price@example.com | +1 (312) 555-0128 | no company
+  Submitted 2026-11-12 15:40 | L-3001935165 | row 30: leads_sheet.csv#row=30
+  Why: high: large job (budget 25,000 >= 10,000); medium: mid-size job (budget 25,000 >= 3,000)
+  New kitchen in a house we just bought. Flexible start date.
+
+[HIGH] Olivia Bennett - Kitchen remodel - budget 18,000 ($18,000)
+  olivia.bennett@example.com | +1 (312) 555-0101 | no company
+  Submitted 2026-11-02 08:14 | L-B24B225F92 | row 3: leads_sheet.csv#row=3
+  Why: high: large job (budget 18,000 >= 10,000); medium: mid-size job (budget 18,000 >= 3,000)
+  We'd like to replace cabinets and countertops in a 1990s kitchen. Hoping to start in January.
+
+[HIGH] Grace Liu - Bathroom remodel - budget 12,000 ($12k)
+  grace.liu@example.com | +1 (312) 555-0110 | no company
+  Submitted 2026-11-05 09:09 | L-F711B4D6A2 | row 12: leads_sheet.csv#row=12
+  Why: high: large job (budget 12,000 >= 10,000); medium: mid-size job (budget 12,000 >= 3,000)
+  Full primary bathroom remodel with a walk-in shower.
+
+[HIGH] Ava Thompson - Bathroom remodel - budget 4,000 ($4,000)
+  ava.thompson@example.com | +1 (773) 555-0119 | no company
+  Submitted 2026-11-08 08:45 | L-BF9C0941E1 | row 21: leads_sheet.csv#row=21
+  Why: high: urgent wording (keyword 'asap'); medium: mid-size job (budget 4,000 >= 3,000)
+  Need a new shower door and re-grouting. ASAP please, guests arriving.
+
+[MEDIUM] Ella Ward - Bathroom remodel - budget 9,500 ($9,500)
+  ella.ward@example.com | +1 (312) 555-0132 | no company
+  Submitted 2026-11-16 09:45 | L-45D2E5ED84 | row 34: leads_sheet.csv#row=34
+  Why: medium: mid-size job (budget 9,500 >= 3,000)
+  Half-bath upgrade before we list the house.
+
+[MEDIUM] Hannah O'Connor - Bathroom remodel - budget 8,000 (5k-8k)
+  hannah.oconnor@example.com | +1 (312) 555-0103 | no company
+  Submitted 2026-11-02 13:05 | L-C56059F2A4 | row 5: leads_sheet.csv#row=5
+  Why: medium: mid-size job (budget 8,000 >= 3,000)
+  Small guest bathroom: new tile and vanity.
+
+[MEDIUM] Charlotte Young - Bathroom remodel - budget 7,000 ($7k)
+  charlotte.young@example.com | +1 (773) 555-0127 | no company
+  Submitted 2026-11-12 09:05 | L-38EEC59BD9 | row 29: leads_sheet.csv#row=29
+  Why: medium: mid-size job (budget 7,000 >= 3,000)
+  Convert a tub to a walk-in shower for my parents.
+
+[MEDIUM] Noah Fischer - Kitchen remodel - budget 6,500 (around $6,500)
+  noah.fischer@example.com | no phone | no company
+  Submitted 2026-11-05 15:18 | L-3894E07228 | row 14: leads_sheet.csv#row=14
+  Why: medium: mid-size job (budget 6,500 >= 3,000)
+  Replace kitchen backsplash and lighting.
+
+[MEDIUM] Evelyn Ross - Kitchen remodel - budget 4,200 ($4,200)
+  evelyn.ross@example.com | +1 (646) 555-0135 | no company
+  Submitted 2026-11-19 16:20 | L-2365574B91 | row 37: leads_sheet.csv#row=37
+  Why: medium: mid-size job (budget 4,200 >= 3,000)
+  Replace countertops only, quartz.
+
+[LOW] Isabella Rossi - Kitchen remodel - budget TBD
+  isabella.rossi@example.com | +1 (646) 555-0122 | no company
+  Submitted 2026-11-09 13:47 | L-3DEB86F957 | row 24: leads_sheet.csv#row=24
+  Galley kitchen, open to ideas.
+
+Repeat inquiries (same email within the dedupe window):
+  Olivia Bennett <olivia.bennett@example.com> - repeat of L-B24B225F92 - row 23
+  Hannah O'Connor <hannah.oconnor@example.com> - repeat of L-C56059F2A4 - row 39
+
+
+========================================================================
+To: office@example.com
+Subject: [Leads] 6 new leads (1 high priority) | 6 need review
+
+Cedar Lane Home Services (fictional) - lead digest for office@example.com
+
+New: 6 (high: 1) | Repeat inquiries: 0 | Need review: 6
+
+[HIGH] Leo Bailey - Handyman - budget 250 ($250)
+  leo.bailey@example.com | +1 (312) 555-0136 | no company
+  Submitted 2026-11-20 08:08 | L-DF2FA5AE7E | row 38: leads_sheet.csv#row=38
+  Why: high: urgent wording (keyword 'emergency')
+  Emergency: front door lock is broken and the door won't close.
+
+[MEDIUM] Ryan Foster - Handyman - budget 3,500 ($3,500)
+  ryan.foster@example.com | +1 (646) 555-0131 | Foster Corner Cafe
+  Submitted 2026-11-15 11:25 | L-BAEF20461B | row 33: leads_sheet.csv#row=33
+  Why: medium: mid-size job (budget 3,500 >= 3,000)
+  Install shelving and fix wobbly tables at our cafe.
+
+[MEDIUM] James Whitfield - Handyman - budget 1,200 (1200)
+  james.whitfield@example.com | +1 (773) 555-0106 ext. 12 | Whitfield Property Management
+  Submitted 2026-11-03 16:47 | L-5AE7C5C184 | row 8: leads_sheet.csv#row=8
+  Why: medium: commercial client (keyword 'property manager', 'multiple units')
+  Property manager with multiple units. Looking for a reliable handyman for small repairs.
+
+[LOW] Liam O'Brien - Handyman - budget 450 ($450)
+  liam.obrien@example.com | 12345 | no company
+  Submitted 2026-11-06 10:55 | L-E15F76F9CF | row 16: leads_sheet.csv#row=16
+  Check: phone not recognised '12345'
+  Replace two interior doors.
+
+[LOW] Ethan Brooks - Handyman - budget 300 ($300)
+  ethan.brooks@example.com | +1 (312) 555-0109 | no company
+  Submitted 2026-11-04 14:22 | L-4D9E47EBEF | row 11: leads_sheet.csv#row=11
+  Mount a TV and fix a squeaky door.
+
+[LOW] Oliver Grant - Handyman - budget 150 ($150)
+  oliver.grant@example.com | +1 (312) 555-0120 | no company
+  Submitted 2026-11-08 11:11 | L-CB906ADFF3 | row 22: leads_sheet.csv#row=22
+  Assemble two bookshelves.
+
+Need review (recorded, not routed):
+  row 6: invalid email 'daniel.kim@example' - L-8EBE6DC06D
+  row 10: missing name - L-E1D1BCC465
+  row 15: invalid email 'chloe.adams@@example.com' - L-B92F8A0D5C
+  row 19: unreadable timestamp 'not-a-date' - L-B70C64AFF3
+  row 26: invalid email 'jack.turner at example.com' - L-3DB840A0A2
+  row 28: missing email - L-C71ABA5277
+

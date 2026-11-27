@@ -1,0 +1,70 @@
+# Template for a real Google Sheet + real mailbox. Copy to config.gsheet.yaml
+# (ignored by git), fill in .env, then:
+#   python -m lead_intake run --config config.gsheet.yaml --dry-run
+#   python -m lead_intake run --config config.gsheet.yaml
+# Not exercised against a live Google account in this repository; the Google
+# Sheets code path is covered by tests with a fake gspread client.
+
+business_name: "Your Business Name"
+
+source:
+  type: gsheet
+  gsheet:
+    spreadsheet_id: ${LEADS_SPREADSHEET_ID}            # the long id in the sheet URL
+    worksheet: ${LEADS_WORKSHEET:-Form Responses 1}    # tab name
+    service_account_file: ${GOOGLE_SERVICE_ACCOUNT_FILE}
+
+columns:
+  submitted_at: Timestamp
+  name: Full Name
+  email: Email
+  phone: Phone
+  company: Company
+  service: Service
+  budget: Budget
+  message: Message
+  status: Status
+  lead_id: Lead ID
+  processed_at: Processed At
+
+timestamp_formats:
+  - "%m/%d/%Y %H:%M:%S"
+  - "%Y-%m-%d %H:%M:%S"
+
+database:
+  path: data/leads.db
+
+dedupe:
+  window_days: 30
+
+phone:
+  default_country_code: "1"
+
+priority:
+  default: low
+  rules:
+    - name: large job
+      priority: high
+      budget_gte: 10000
+    - name: urgent wording
+      priority: high
+      keywords_any: [urgent, asap, emergency, leak]
+    - name: mid-size job
+      priority: medium
+      budget_gte: 3000
+
+routing:
+  default_owner: ${LEADS_DEFAULT_OWNER}
+  by_service: {}
+
+notify:
+  from: ${LEADS_MAIL_FROM}
+  subject_prefix: "[Leads]"
+  smtp:
+    host: ${SMTP_HOST}
+    port: ${SMTP_PORT:-587}
+    username: ${SMTP_USERNAME:-}
+    password: ${SMTP_PASSWORD:-}
+    starttls: ${SMTP_STARTTLS:-true}
+    use_ssl: ${SMTP_USE_SSL:-false}
+    timeout: 20

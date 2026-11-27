@@ -1,0 +1,5 @@
+status: success, error: None
+Run manually                 runs=1 items out=[[1]]
+Read form rows               runs=1 items out=[[40]]
+Clean, validate and score    runs=1 items out=[[40]]
+Skip rows seen before        runs=1 items out=[[0, 40]]

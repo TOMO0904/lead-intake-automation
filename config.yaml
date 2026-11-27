@@ -1,0 +1,93 @@
+# lead-intake-automation configuration.
+# ${NAME} / ${NAME:-default} read environment variables (a .env file next to
+# this file is loaded first). Relative paths are relative to this file.
+#
+# This file is set up for the local demo: the "sheet" is a CSV file and mail
+# goes to a local SMTP server. For a real Google Sheet and mailbox copy
+# config.gsheet.example.yaml.
+
+business_name: "Cedar Lane Home Services (fictional)"
+
+source:
+  type: csv                     # csv | gsheet
+  csv:
+    path: .demo/leads_sheet.csv # created by `python -m lead_intake demo`
+
+# Known service names. Typed values are matched ignoring case and stored with
+# this spelling ("kitchen REMODEL" -> "Kitchen remodel").
+services: [Kitchen remodel, Bathroom remodel, Roof repair, Painting, Handyman]
+
+# Header text in your sheet for each field (matching ignores case and spaces).
+columns:
+  submitted_at: Timestamp
+  name: Full Name
+  email: Email
+  phone: Phone
+  company: Company
+  service: Service
+  budget: Budget
+  message: Message
+  # Written back by the automation; added to the header if missing.
+  status: Status
+  lead_id: Lead ID
+  processed_at: Processed At
+
+timestamp_formats:              # tried in order; ISO 8601 is always accepted
+  - "%Y-%m-%d %H:%M:%S"
+  - "%m/%d/%Y %H:%M:%S"         # Google Forms, US locale
+  - "%m/%d/%Y %H:%M"
+
+database:
+  path: .demo/leads.db
+  lock_stale_minutes: 30        # a lock older than this is treated as left over from a crash
+
+dedupe:
+  window_days: 30               # same email again within N days = repeat inquiry
+
+phone:
+  default_country_code: "1"     # numbers typed without +country are assumed to be this
+
+# Every rule whose conditions all match is listed in the email; the highest
+# priority wins. Conditions: budget_gte, keywords_any (whole words, any case),
+# services_any.
+priority:
+  default: low
+  rules:
+    - name: large job
+      priority: high
+      budget_gte: 10000
+    - name: urgent wording
+      priority: high
+      keywords_any: [urgent, asap, emergency, leak, leaking, flooding, "as soon as possible"]
+    - name: mid-size job
+      priority: medium
+      budget_gte: 3000
+    - name: commercial client
+      priority: medium
+      keywords_any: [office, restaurant, "retail", "property manager", "multiple units"]
+
+# Who gets each lead. Repeat inquiries go to whoever owns the original lead;
+# rows that need review go to default_owner.
+routing:
+  default_owner: office@example.com
+  by_service:
+    Kitchen remodel: kitchens@example.com
+    Bathroom remodel: kitchens@example.com
+    Roof repair: exteriors@example.com
+    Painting: exteriors@example.com
+
+notify:
+  from: "Lead Intake Bot <lead-bot@example.com>"
+  subject_prefix: "[Leads]"
+  message_excerpt_chars: 280
+  smtp:
+    host: ${SMTP_HOST:-127.0.0.1}
+    port: ${SMTP_PORT:-8025}
+    username: ${SMTP_USERNAME:-}
+    password: ${SMTP_PASSWORD:-}
+    starttls: ${SMTP_STARTTLS:-false}
+    use_ssl: ${SMTP_USE_SSL:-false}
+    timeout: 20
+
+demo:
+  sample_csv: data/sample_leads.csv

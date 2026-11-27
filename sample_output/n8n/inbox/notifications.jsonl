@@ -1,0 +1,4 @@
+{"received_at": "2026-11-27T16:59:46", "to": "exteriors@example.com", "subject": "[Leads] 12 new leads (4 high priority) | 2 repeat inquiries", "lead_rows": [2, 4, 9, 13, 17, 18, 20, 25, 27, 31, 32, 35, 36, 40], "file": "notification-01-exteriors-example-com.html"}
+{"received_at": "2026-11-27T16:59:46", "to": "kitchens@example.com", "subject": "[Leads] 12 new leads (6 high priority) | 2 repeat inquiries", "lead_rows": [3, 5, 7, 12, 14, 21, 23, 24, 29, 30, 34, 37, 39, 41], "file": "notification-02-kitchens-example-com.html"}
+{"received_at": "2026-11-27T16:59:46", "to": "office@example.com", "subject": "[Leads] 6 new leads (1 high priority)", "lead_rows": [8, 11, 16, 22, 33, 38], "file": "notification-03-office-example-com.html"}
+{"received_at": "2026-11-27T16:59:46", "to": "office@example.com", "subject": "[Leads] 6 rows need review", "lead_rows": [6, 10, 15, 19, 26, 28], "file": "notification-04-office-example-com.html"}

@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Local state created by runs and the demo
+.demo/
+received/
+*.db
+*.db-journal
+*.lock
+
+# n8n local home (database, encryption key, dedupe history)
+.n8n-local/
+
+# Secrets and personal config
+.env
+config.gsheet.yaml
+*service-account*.json
+credentials*.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

@@ -1,0 +1,24 @@
+== lead-intake demo ==
+Re-using demo state in .demo/ (add --reset to start over)
+Local SMTP server listening on 127.0.0.1:56667 (mail is saved, never relayed)
+
+Run #2: 40 rows read, 40 already processed, 0 new -> 0 leads, 0 need review, 0 duplicates | sent 0 email(s) covering 0 lead(s), 0 failed | sheet rows updated: 0 | status: ok
+
+Emails received by the local SMTP server: 0
+
+SQLite (leads.db): 40 leads stored
+  status=duplicate     notify=sent     4
+  status=needs_review  notify=sent     6
+  status=new           notify=sent     30
+  Highest-priority leads:
+    L-9624EE7C42  high   Sebastian Moore        Kitchen remodel      50,000  -> kitchens@example.com
+    L-242C72105D  high   Sofia Marquez          Kitchen remodel      45,000  -> kitchens@example.com
+    L-3001935165  high   Samuel Price           Kitchen remodel      25,000  -> kitchens@example.com
+    L-D301B701F5  high   Benjamin Ortiz         Roof repair          22,000  -> exteriors@example.com
+    L-B24B225F92  high   Olivia Bennett         Kitchen remodel      18,000  -> kitchens@example.com
+  Runs:
+    #1 2026-11-27 17:33:26 ok      rows=40 new=40 emails=3 leads_notified=40
+    #2 2026-11-27 17:33:26 ok      rows=40 new=0 emails=0 leads_notified=0
+
+Saved emails and exports to: sample_output\python\run2
+SMTP server stopped.

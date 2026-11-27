@@ -1,0 +1,2 @@
+id,started_at,finished_at,source,status,rows_seen,new_rows,new_leads,needs_review,duplicates,emails_sent,leads_notified,notify_failed,rows_written_back,error
+1,2026-11-27 17:33:26,2026-11-27 17:33:26,csv:leads_sheet.csv,ok,40,40,30,6,4,3,40,0,40,

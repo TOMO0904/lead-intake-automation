@@ -1,0 +1,241 @@
+From: Lead Intake Bot <lead-bot@example.com>
+To: office@example.com
+Subject: [Leads] 6 new leads (1 high priority) | 6 need review
+Date: Fri, 27 Nov 2026 17:33:26 +0900
+Message-ID: <179576840610.41716.13412407139444258725@example.com>
+X-Lead-Ids: L-DF2FA5AE7E, L-BAEF20461B, L-5AE7C5C184, L-E15F76F9CF,
+ L-4D9E47EBEF, L-CB906ADFF3, L-8EBE6DC06D, L-E1D1BCC465, L-B92F8A0D5C,
+ L-B70C64AFF3, L-3DB840A0A2, L-C71ABA5277
+X-Lead-Intake-Run: 1
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0770416122670436670=="
+
+--===============0770416122670436670==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Cedar Lane Home Services (fictional) - lead digest for office@example.com
+
+New: 6 (high: 1) | Repeat inquiries: 0 | Need review: 6
+
+[HIGH] Leo Bailey - Handyman - budget 250 ($250)
+  leo.bailey@example.com | +1 (312) 555-0136 | no company
+  Submitted 2026-11-20 08:08 | L-DF2FA5AE7E | row 38: leads_sheet.csv#row=3D38
+  Why: high: urgent wording (keyword 'emergency')
+  Emergency: front door lock is broken and the door won't close.
+
+[MEDIUM] Ryan Foster - Handyman - budget 3,500 ($3,500)
+  ryan.foster@example.com | +1 (646) 555-0131 | Foster Corner Cafe
+  Submitted 2026-11-15 11:25 | L-BAEF20461B | row 33: leads_sheet.csv#row=3D33
+  Why: medium: mid-size job (budget 3,500 >=3D 3,000)
+  Install shelving and fix wobbly tables at our cafe.
+
+[MEDIUM] James Whitfield - Handyman - budget 1,200 (1200)
+  james.whitfield@example.com | +1 (773) 555-0106 ext. 12 | Whitfield Propert=
+y Management
+  Submitted 2026-11-03 16:47 | L-5AE7C5C184 | row 8: leads_sheet.csv#row=3D8
+  Why: medium: commercial client (keyword 'property manager', 'multiple units=
+')
+  Property manager with multiple units. Looking for a reliable handyman for s=
+mall repairs.
+
+[LOW] Liam O'Brien - Handyman - budget 450 ($450)
+  liam.obrien@example.com | 12345 | no company
+  Submitted 2026-11-06 10:55 | L-E15F76F9CF | row 16: leads_sheet.csv#row=3D16
+  Check: phone not recognised '12345'
+  Replace two interior doors.
+
+[LOW] Ethan Brooks - Handyman - budget 300 ($300)
+  ethan.brooks@example.com | +1 (312) 555-0109 | no company
+  Submitted 2026-11-04 14:22 | L-4D9E47EBEF | row 11: leads_sheet.csv#row=3D11
+  Mount a TV and fix a squeaky door.
+
+[LOW] Oliver Grant - Handyman - budget 150 ($150)
+  oliver.grant@example.com | +1 (312) 555-0120 | no company
+  Submitted 2026-11-08 11:11 | L-CB906ADFF3 | row 22: leads_sheet.csv#row=3D22
+  Assemble two bookshelves.
+
+Need review (recorded, not routed):
+  row 6: invalid email 'daniel.kim@example' - L-8EBE6DC06D
+  row 10: missing name - L-E1D1BCC465
+  row 15: invalid email 'chloe.adams@@example.com' - L-B92F8A0D5C
+  row 19: unreadable timestamp 'not-a-date' - L-B70C64AFF3
+  row 26: invalid email 'jack.turner at example.com' - L-3DB840A0A2
+  row 28: missing email - L-C71ABA5277
+
+--===============0770416122670436670==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!doctype html>
+<html><body style=3D"margin:0;background:#f2f4f7;font-family:Arial,Helvetica,=
+sans-serif;color:#101828">
+<table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0"><tr><td align=3D"ce=
+nter" style=3D"padding:20px">
+<table width=3D"640" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:=
+#fff;border:1px solid #eaecf0;border-radius:8px">
+<tr><td style=3D"padding:16px;background:#101828;color:#fff;border-radius:8px=
+ 8px 0 0">
+<div style=3D"font-size:12px;opacity:.8">Cedar Lane Home Services (fictional)=
+</div>
+<div style=3D"font-size:18px;font-weight:bold">Lead digest for office@example=
+.com</div></td></tr>
+<tr><td style=3D"padding:12px 16px;font-size:14px"><b>6</b> new (<b>1</b> hig=
+h priority) &middot; <b>0</b> repeat inquiries &middot; <b>6</b> need review<=
+/td></tr>
+<tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#b42318;color:#fff;font-size:12px;font-weight:bold">HIGH</span>
+<b style=3D"font-size:15px;margin-left:6px">Leo Bailey</b> <span style=3D"col=
+or:#475467"></span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Handyman</b></td></tr>
+<tr><td>Budget</td><td>250 ($250)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:leo.bailey@example.com" style=3D"colo=
+r:#175cd3">leo.bailey@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (312) 555-0136</td></tr>
+<tr><td>Submitted</td><td>2026-11-20 08:08</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D38=
+</span> &middot; L-DF2FA5AE7E</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Emergency: front door lock is broken and the door wo=
+n&#x27;t close.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>high: urgent wording (keyword &#x27;emergency&#x27;)</li></ul>=
+</div>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#b54708;color:#fff;font-size:12px;font-weight:bold">MEDIUM</span>
+<b style=3D"font-size:15px;margin-left:6px">Ryan Foster</b> <span style=3D"co=
+lor:#475467">Foster Corner Cafe</span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Handyman</b></td></tr>
+<tr><td>Budget</td><td>3,500 ($3,500)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:ryan.foster@example.com" style=3D"col=
+or:#175cd3">ryan.foster@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (646) 555-0131</td></tr>
+<tr><td>Submitted</td><td>2026-11-15 11:25</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D33=
+</span> &middot; L-BAEF20461B</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Install shelving and fix wobbly tables at our cafe.<=
+/p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>medium: mid-size job (budget 3,500 &gt;=3D 3,000)</li></ul></d=
+iv>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#b54708;color:#fff;font-size:12px;font-weight:bold">MEDIUM</span>
+<b style=3D"font-size:15px;margin-left:6px">James Whitfield</b> <span style=
+=3D"color:#475467">Whitfield Property Management</span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Handyman</b></td></tr>
+<tr><td>Budget</td><td>1,200 (1200)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:james.whitfield@example.com" style=3D=
+"color:#175cd3">james.whitfield@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (773) 555-0106 ext. 12</td></tr>
+<tr><td>Submitted</td><td>2026-11-03 16:47</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D8<=
+/span> &middot; L-5AE7C5C184</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Property manager with multiple units. Looking for a =
+reliable handyman for small repairs.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>medium: commercial client (keyword &#x27;property manager&#x27=
+;, &#x27;multiple units&#x27;)</li></ul></div>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#475467;color:#fff;font-size:12px;font-weight:bold">LOW</span>
+<b style=3D"font-size:15px;margin-left:6px">Liam O&#x27;Brien</b> <span style=
+=3D"color:#475467"></span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Handyman</b></td></tr>
+<tr><td>Budget</td><td>450 ($450)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:liam.obrien@example.com" style=3D"col=
+or:#175cd3">liam.obrien@example.com</a></td></tr>
+<tr><td>Phone</td><td>12345</td></tr>
+<tr><td>Submitted</td><td>2026-11-06 10:55</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D16=
+</span> &middot; L-E15F76F9CF</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Replace two interior doors.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>default priority</li></ul></div><p style=3D"margin:6px 0;color=
+:#b54708"><b>Check:</b> phone not recognised &#x27;12345&#x27;</p>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#475467;color:#fff;font-size:12px;font-weight:bold">LOW</span>
+<b style=3D"font-size:15px;margin-left:6px">Ethan Brooks</b> <span style=3D"c=
+olor:#475467"></span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Handyman</b></td></tr>
+<tr><td>Budget</td><td>300 ($300)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:ethan.brooks@example.com" style=3D"co=
+lor:#175cd3">ethan.brooks@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (312) 555-0109</td></tr>
+<tr><td>Submitted</td><td>2026-11-04 14:22</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D11=
+</span> &middot; L-4D9E47EBEF</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Mount a TV and fix a squeaky door.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>default priority</li></ul></div>
+</td></tr><tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0">
+<span style=3D"display:inline-block;padding:2px 8px;border-radius:10px;backgr=
+ound:#475467;color:#fff;font-size:12px;font-weight:bold">LOW</span>
+<b style=3D"font-size:15px;margin-left:6px">Oliver Grant</b> <span style=3D"c=
+olor:#475467"></span>
+<table style=3D"margin-top:6px;font-size:13px;color:#344054" cellpadding=3D"2=
+">
+<tr><td>Service</td><td><b>Handyman</b></td></tr>
+<tr><td>Budget</td><td>150 ($150)</td></tr>
+<tr><td>Email</td><td><a href=3D"mailto:oliver.grant@example.com" style=3D"co=
+lor:#175cd3">oliver.grant@example.com</a></td></tr>
+<tr><td>Phone</td><td>+1 (312) 555-0120</td></tr>
+<tr><td>Submitted</td><td>2026-11-08 11:11</td></tr>
+<tr><td>Source</td><td><span style=3D"color:#475467">leads_sheet.csv#row=3D22=
+</span> &middot; L-CB906ADFF3</td></tr>
+</table>
+<p style=3D"margin:8px 0;padding:8px;background:#f9fafb;border-left:3px solid=
+ #d0d5dd;font-size:13px">Assemble two bookshelves.</p>
+<div style=3D"font-size:12px;color:#475467">Priority reasons:<ul style=3D"mar=
+gin:2px 0"><li>default priority</li></ul></div>
+</td></tr>
+
+<tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0"><b>Need revi=
+ew (recorded in the database, not routed)</b><table style=3D"margin-top:6px;f=
+ont-size:13px;border-collapse:collapse" cellpadding=3D"4"><tr style=3D"backgr=
+ound:#f2f4f7;text-align:left"><th>Row</th><th>Reason</th><th>As typed (name /=
+ email)</th></tr><tr><td><span style=3D"color:#475467">leads_sheet.csv#row=3D=
+6</span></td><td>invalid email &#x27;daniel.kim@example&#x27;</td><td>Daniel =
+Kim / daniel.kim@example</td></tr><tr><td><span style=3D"color:#475467">leads=
+_sheet.csv#row=3D10</span></td><td>missing name</td><td> / noname@example.com=
+</td></tr><tr><td><span style=3D"color:#475467">leads_sheet.csv#row=3D15</spa=
+n></td><td>invalid email &#x27;chloe.adams@@example.com&#x27;</td><td>Chloe A=
+dams / chloe.adams@@example.com</td></tr><tr><td><span style=3D"color:#475467=
+">leads_sheet.csv#row=3D19</span></td><td>unreadable timestamp &#x27;not-a-da=
+te&#x27;</td><td>Mia Patel / mia.patel@example.com</td></tr><tr><td><span sty=
+le=3D"color:#475467">leads_sheet.csv#row=3D26</span></td><td>invalid email &#=
+x27;jack.turner at example.com&#x27;</td><td>Jack Turner / jack.turner at exa=
+mple.com</td></tr><tr><td><span style=3D"color:#475467">leads_sheet.csv#row=
+=3D28</span></td><td>missing email</td><td>William Hayes / </td></tr></table>=
+</td></tr>
+<tr><td style=3D"padding:12px 16px;border-top:1px solid #eaecf0;font-size:11p=
+x;color:#667085">
+Sent automatically by lead-intake-automation. Each row is also marked in the =
+sheet's Status column.</td></tr>
+</table></td></tr></table></body></html>
+
+--===============0770416122670436670==--

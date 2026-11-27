@@ -1,0 +1,229 @@
+{
+  "id": "leadIntakeLocal1",
+  "name": "Lead intake (local demo, no credentials)",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Run manually",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        300
+      ],
+      "id": "run-manually"
+    },
+    {
+      "parameters": {
+        "url": "http://127.0.0.1:8765/rows",
+        "options": {}
+      },
+      "name": "Read form rows",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        300
+      ],
+      "id": "read-form-rows"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Clean, validate, flag repeat inquiries inside this batch and score every row.\n// Simplified port of the Python rules (lead_intake/normalize.py, rules.py, config.yaml).\nconst OWNERS = {\n  'kitchen remodel': 'kitchens@example.com', 'bathroom remodel': 'kitchens@example.com',\n  'roof repair': 'exteriors@example.com', 'painting': 'exteriors@example.com',\n};\nconst DEFAULT_OWNER = 'office@example.com';\nconst DEDUPE_DAYS = 30;\nconst URGENT = ['urgent', 'asap', 'emergency', 'leak', 'leaking', 'flooding', 'as soon as possible'];\nconst COMMERCIAL = ['office', 'restaurant', 'retail', 'property manager', 'multiple units'];\n\nconst clean = (v) => String(v ?? '').replace(/\\s+/g, ' ').trim();\nconst cap = (p) => (p.toLowerCase().startsWith('mc') && p.length > 2)\n  ? 'Mc' + p[2].toUpperCase() + p.slice(3).toLowerCase()\n  : p.charAt(0).toUpperCase() + p.slice(1).toLowerCase();\nconst PARTICLES = ['van', 'von', 'de', 'da', 'del', 'der', 'di', 'la', 'le', 'du'];\nfunction formatName(v) {\n  const n = clean(v);\n  if (!n || !(n === n.toLowerCase() || n === n.toUpperCase())) return n; // keep mixed case as typed\n  return n.split(' ').map((w, i) => {\n    if (i > 0 && PARTICLES.includes(w.toLowerCase())) return w.toLowerCase();\n    return w.split('-').map((part) => part.split(\"'\").map(cap).join(\"'\")).join('-');\n  }).join(' ');\n}\nconst EMAIL = /^[a-z0-9!#$%&'*+/=?^_`{|}~-]+(\\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z]{2,63}$/;\nfunction formatPhone(v) {\n  const raw = clean(v);\n  if (!raw) return '';\n  const d = raw.replace(/\\D/g, '');\n  const ten = d.length === 10 ? d : (d.length === 11 && d[0] === '1' ? d.slice(1) : null);\n  if (ten) return `+1 (${ten.slice(0, 3)}) ${ten.slice(3, 6)}-${ten.slice(6)}`;\n  return raw.startsWith('+') ? '+' + d : raw;\n}\nfunction parseBudget(v) {\n  const t = clean(v).toLowerCase().replace(/,/g, '').replace(/us\\$|usd|dollars?|\\$/g, ' ');\n  const nums = [...t.matchAll(/(\\d+(?:\\.\\d+)?)\\s*([km])?(?![a-z])/g)]\n    .map((m) => parseFloat(m[1]) * (m[2] === 'k' ? 1000 : m[2] === 'm' ? 1e6 : 1));\n  return nums.length ? Math.max(...nums) : null;\n}\nfunction parseTimestamp(v) {\n  const t = clean(v);\n  let m = t.match(/^(\\d{4})-(\\d{2})-(\\d{2})[ T](\\d{1,2}):(\\d{2})(?::(\\d{2}))?$/);\n  if (m) return new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +(m[6] || 0)));\n  m = t.match(/^(\\d{1,2})\\/(\\d{1,2})\\/(\\d{4}) (\\d{1,2}):(\\d{2})(?::(\\d{2}))?$/);\n  if (m) return new Date(Date.UTC(+m[3], +m[1] - 1, +m[2], +m[4], +m[5], +(m[6] || 0)));\n  return null;\n}\nconst escapeRe = (s) => s.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&');\nconst hasWord = (text, w) => new RegExp('\\\\b' + escapeRe(w) + '\\\\b', 'i').test(text);\n\nconst leads = $input.all().map((item, i) => {\n  const r = item.json;\n  const review = [];\n  const submitted = parseTimestamp(r['Timestamp']);\n  if (!clean(r['Timestamp'])) review.push('missing timestamp');\n  else if (!submitted) review.push(`unreadable timestamp '${clean(r['Timestamp'])}'`);\n  const name = formatName(r['Full Name']);\n  if (!name) review.push('missing name');\n  const rawEmail = clean(r['Email']);\n  const email = rawEmail.toLowerCase().replace(/^mailto:/, '');\n  if (!rawEmail) review.push('missing email');\n  else if (!EMAIL.test(email) || email.includes('..')) review.push(`invalid email '${rawEmail}'`);\n  const service = clean(r['Service']);\n  const message = String(r['Message'] ?? '').split('\\n').map(clean).filter(Boolean).join('\\n');\n  const budget = parseBudget(r['Budget']);\n\n  const text = service + '\\n' + message;\n  const reasons = [];\n  let priority = 'low';\n  const bump = (p, why) => {\n    reasons.push(`${p}: ${why}`);\n    if (p === 'high' || (p === 'medium' && priority === 'low')) priority = p;\n  };\n  if (budget !== null && budget >= 10000) bump('high', `budget ${budget} >= 10000`);\n  const urgent = URGENT.filter((w) => hasWord(text, w));\n  if (urgent.length) bump('high', 'keyword ' + urgent.join(', '));\n  if (budget !== null && budget >= 3000 && budget < 10000) bump('medium', `budget ${budget} >= 3000`);\n  const commercial = COMMERCIAL.filter((w) => hasWord(text, w));\n  if (commercial.length) bump('medium', 'keyword ' + commercial.join(', '));\n\n  const owner = review.length ? DEFAULT_OWNER : (OWNERS[service.toLowerCase()] || DEFAULT_OWNER);\n  // Stable key used by \"Remove Duplicates\" to skip rows handled in earlier executions.\n  const lead_key = [clean(r['Timestamp']), email, name.toLowerCase(), message.toLowerCase()].join('|');\n  return {\n    row: r.row_number ?? i + 2, lead_key, submitted_at: submitted ? submitted.toISOString() : clean(r['Timestamp']),\n    name, email, phone: formatPhone(r['Phone']), company: clean(r['Company']), service,\n    budget_text: clean(r['Budget']), budget, message, priority, priority_reasons: reasons.join('; '),\n    review_reasons: review.join('; '), status: review.length ? 'needs_review' : 'new',\n    duplicate_of_row: null, owner, _ts: submitted,\n  };\n});\n\n// Repeat inquiry: same email within DEDUPE_DAYS of the previous contact (this batch only).\nconst last = {};\nfor (const l of leads.filter((x) => x.status !== 'needs_review').sort((a, b) => a._ts - b._ts)) {\n  const prev = last[l.email];\n  if (prev && l._ts - prev.ts <= DEDUPE_DAYS * 86400000) {\n    l.status = 'duplicate';\n    l.duplicate_of_row = prev.firstRow;\n    l.owner = prev.owner;\n    last[l.email] = { ...prev, ts: l._ts };\n  } else {\n    last[l.email] = { ts: l._ts, owner: l.owner, firstRow: l.row };\n  }\n}\nreturn leads.map(({ _ts, ...lead }) => ({ json: lead }));\n"
+      },
+      "name": "Clean, validate and score",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        300
+      ],
+      "id": "clean-validate-and-score"
+    },
+    {
+      "parameters": {
+        "operation": "removeItemsSeenInPreviousExecutions",
+        "logic": "removeItemsWithAlreadySeenKeyValues",
+        "dedupeValue": "={{ $json.lead_key }}",
+        "options": {}
+      },
+      "name": "Skip rows seen before",
+      "type": "n8n-nodes-base.removeDuplicates",
+      "typeVersion": 2,
+      "position": [
+        660,
+        300
+      ],
+      "id": "skip-rows-seen-before"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "status-check",
+              "leftValue": "={{ $json.status }}",
+              "rightValue": "needs_review",
+              "operator": {
+                "type": "string",
+                "operation": "notEquals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "name": "Valid row?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        880,
+        300
+      ],
+      "id": "valid-row?"
+    },
+    {
+      "parameters": {
+        "jsCode": "// One digest per owner: new leads (highest priority first) plus repeat inquiries.\nconst esc = (s) => String(s ?? '').replace(/[&<>\"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;' }[c]));\nconst rank = { high: 0, medium: 1, low: 2 };\nconst byOwner = {};\nfor (const { json: lead } of $input.all()) (byOwner[lead.owner] = byOwner[lead.owner] || []).push(lead);\n\nreturn Object.keys(byOwner).sort().map((owner) => {\n  const leads = byOwner[owner];\n  const fresh = leads.filter((l) => l.status === 'new')\n    .sort((a, b) => rank[a.priority] - rank[b.priority] || (b.budget || 0) - (a.budget || 0));\n  const repeats = leads.filter((l) => l.status === 'duplicate');\n  const high = fresh.filter((l) => l.priority === 'high').length;\n  const parts = [];\n  if (fresh.length) parts.push(`${fresh.length} new lead${fresh.length === 1 ? '' : 's'}` + (high ? ` (${high} high priority)` : ''));\n  if (repeats.length) parts.push(`${repeats.length} repeat inquir${repeats.length === 1 ? 'y' : 'ies'}`);\n  const rows = fresh.map((l) => `<tr><td><b>${l.priority.toUpperCase()}</b></td><td>${esc(l.name)}</td>`\n    + `<td>${esc(l.service)}</td><td>${l.budget ?? '-'}</td><td>${esc(l.email)}</td><td>${esc(l.phone)}</td>`\n    + `<td>${esc(l.priority_reasons)}</td><td>row ${l.row}</td></tr>`).join('');\n  const reps = repeats.map((l) => `<li>${esc(l.name)} &lt;${esc(l.email)}&gt;: row ${l.row}, repeat of row ${l.duplicate_of_row}</li>`).join('');\n  const html = `<h2>New leads for ${esc(owner)}</h2>`\n    + '<table border=\"1\" cellpadding=\"4\" cellspacing=\"0\"><tr><th>Priority</th><th>Name</th><th>Service</th>'\n    + '<th>Budget</th><th>Email</th><th>Phone</th><th>Why</th><th>Sheet</th></tr>' + rows + '</table>'\n    + (reps ? `<h3>Repeat inquiries</h3><ul>${reps}</ul>` : '');\n  return { json: { to: owner, subject: '[Leads] ' + parts.join(' | '), lead_rows: leads.map((l) => l.row), html } };\n});\n"
+      },
+      "name": "Build owner digests",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        200
+      ],
+      "id": "build-owner-digests"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Rows that failed validation are not dropped: they go to the office as one review list.\nconst esc = (s) => String(s ?? '').replace(/[&<>\"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;' }[c]));\nconst items = $input.all().map((i) => i.json);\nconst list = items.map((l) => `<li>row ${l.row} (${esc(l.name) || 'no name'}): ${esc(l.review_reasons)}</li>`).join('');\nreturn [{ json: {\n  to: 'office@example.com',\n  subject: `[Leads] ${items.length} row${items.length === 1 ? '' : 's'} need review`,\n  lead_rows: items.map((l) => l.row),\n  html: `<h2>Form rows that need review</h2><ul>${list}</ul>`,\n} }];\n"
+      },
+      "name": "Build review list",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        400
+      ],
+      "id": "build-review-list"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/notify",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      },
+      "name": "Send to local inbox",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1320,
+        300
+      ],
+      "id": "send-to-local-inbox"
+    }
+  ],
+  "connections": {
+    "Run manually": {
+      "main": [
+        [
+          {
+            "node": "Read form rows",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read form rows": {
+      "main": [
+        [
+          {
+            "node": "Clean, validate and score",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Clean, validate and score": {
+      "main": [
+        [
+          {
+            "node": "Skip rows seen before",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Skip rows seen before": {
+      "main": [
+        [
+          {
+            "node": "Valid row?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Valid row?": {
+      "main": [
+        [
+          {
+            "node": "Build owner digests",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Build review list",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build owner digests": {
+      "main": [
+        [
+          {
+            "node": "Send to local inbox",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build review list": {
+      "main": [
+        [
+          {
+            "node": "Send to local inbox",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false,
+  "pinData": {},
+  "tags": []
+}
